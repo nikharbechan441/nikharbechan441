@@ -10,6 +10,7 @@ I bridge accounting & financial operations (Cost & Management Accounting, CIMA, 
 
 | Project | Live App | Repository | Core Stack |
 | :--- | :--- | :--- | :--- |
+| **Ayan Insurance Brokers** — FSP `37497` brokerage platform with multi-route static SSR/SEO, QR vCard & Playwright gates | [ayanins.co.za](https://ayanins.co.za) | [nikharbechan441/ayan-insurance-brokers](https://github.com/nikharbechan441/ayan-insurance-brokers) | React 19, TypeScript, Tailwind v4, Vite 6, Cloudflare Workers, Playwright |
 | **FulfillAudit** — Zero-PII 3PL invoice overcharge auditor & QuickBooks/Xero Landed-COGS subledger | [fulfillaudit.com](https://fulfillaudit.com) | [nikharbechan441/fulfillaudit](https://github.com/nikharbechan441/fulfillaudit) | Cloudflare Workers, Vanilla ES6, Native `.xlsx`, Whop Standard Webhooks |
 | **TaxClean ZA** — Desktop PDF bank statement OCR parser & SARS / Sage Pastel / Xero / QuickBooks exporter | [taxcleanza.com](https://taxcleanza.com) | [nikharbechan441/taxclean-za](https://github.com/nikharbechan441/taxclean-za) | Python, CustomTkinter, RapidOCR (ONNX Runtime), pypdf/pdfplumber, RSA-1024 licensing, Cloudflare Workers |
 | **PullThru** — Group event RSVP, direct PayShap/card bill splits & bank Proof-of-Payment verification | [pullthru.co.za](https://pullthru.co.za) | [nikharbechan441/pullthru](https://github.com/nikharbechan441/pullthru) | Next.js 15, React 19, TypeScript, Tailwind v4, Cloudflare Workers, Supabase, Capacitor Android |
@@ -21,9 +22,9 @@ I bridge accounting & financial operations (Cost & Management Accounting, CIMA, 
 
 ## Core Engineering & Technical Focus
 
-- **Fintech & Compliance Automation:** Zero-PII browser-RAM data sanitization, native OOXML `.xlsx` & balanced ERP journal compilers, SA Proof-of-Payment (POP) parsing, SHA-256 anti-replay checks, AES-256-GCM column encryption, SARS VAT201 schedules, and Sage Pastel / Xero / QuickBooks export pipelines.
+- **Fintech & Compliance Automation:** Zero-PII browser-RAM data sanitization, native OOXML `.xlsx` & balanced ERP journal compilers, SA Proof-of-Payment (POP) parsing, SHA-256 anti-replay checks, AES-256-GCM column encryption, SARS VAT201 / FAIS / POPIA compliance workflows, and Sage Pastel / Xero / QuickBooks export pipelines.
 - **Full-Stack & Edge Systems:** TypeScript, Next.js, React, Vanilla ES6, Express, Python desktop/OCR tooling, Cloudflare Workers + D1 SQLite, Supabase, and Capacitor Android (`com.pullthru.za`).
-- **Verification & Security Hygiene:** Automated test suites (`18` security/billing/math suites on FulfillAudit, `142` tests on PullThru, `23` unit/server/Worker tests on PlayUnpause), Standard Webhooks / Yoco / Whop replay guards, and strict secret separation.
+- **Verification & Security Hygiene:** Automated Playwright & unit suites (`17` route/OG/vCard gates on Ayan Insurance, `18` security/billing/math suites on FulfillAudit, `148` tests on PullThru, `23` tests on PlayUnpause), Standard Webhooks / Yoco / Whop replay guards, and strict secret separation.
 
 ---
 
